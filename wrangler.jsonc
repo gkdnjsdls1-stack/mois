@@ -1,0 +1,8 @@
+{
+ "name":"mois-catalog",
+ "main":"worker.mjs",
+ "compatibility_date":"2026-06-01",
+ "workers_dev":true,
+ "d1_databases":[{"binding":"DB","database_name":"mois-catalog"}],
+ "rules":[{"type":"Text","globs":["**/*.html"],"fallthrough":true}]
+}
